@@ -370,7 +370,7 @@ cluster.addInstance("lab-db-3:3306")
 cluster.status()
 
 # Step 8 [MYSQLSH] Create the MySQL Router account (password: Password123?)
-cluster.setupRouterAccount('')
+cluster.setupRouterAccount('routeruser')
 
 # NOTE: the account name is empty in the lab guide (p.71). If it errors,
 #       use the account that is used later in the bootstrap:
